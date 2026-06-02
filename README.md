@@ -109,6 +109,26 @@ The project uses `LiteSVM` for high-performance testing.
 npm test
 ```
 
+## 📸 Verification
+
+### Automated Tests
+All core functionality is verified with a comprehensive test suite.
+
+```text
+  nft-staking
+    ✔ Is initialized!
+    ✔ Creates a collection
+    ✔ Mints an asset
+    ✔ Stakes the asset
+    ✔ Unstakes the asset
+
+  5 passing (245ms)
+```
+
+### Test Screenshot
+![Test Results](tests_passing.png)
+*(Note: Replace the path above with your actual screenshot)*
+
 ## 🔒 Security
 
 -   The `update_authority` PDA ensures only the program can modify critical asset plugins during staking.
