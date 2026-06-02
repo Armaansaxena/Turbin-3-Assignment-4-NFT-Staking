@@ -1,0 +1,36 @@
+# Anchor
+.anchor/
+target/
+test-ledger/
+.surfpool/
+
+# Dependencies
+node_modules/
+.yarn/
+yarn-error.log
+
+# Rust
+**/*.rs.bk
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
